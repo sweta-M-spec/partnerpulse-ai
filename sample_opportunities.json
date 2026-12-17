@@ -1,0 +1,50 @@
+[
+  {
+    "opportunity_id": "PP-1001",
+    "customer_name": "Northstar Maritime (Fictional)",
+    "industry": "Transportation",
+    "stage": "Qualification",
+    "business_problem": "The customer wants to consolidate fragmented communications and automate document-heavy chartering workflows.",
+    "aws_solution": "Amazon S3, AWS Lambda, Amazon Bedrock",
+    "estimated_monthly_aws_spend": 1800,
+    "target_close_date": "2027-02-28",
+    "next_action": "Schedule discovery workshop with customer technology lead",
+    "owner": "Partner Alliance Manager"
+  },
+  {
+    "opportunity_id": "PP-1002",
+    "customer_name": "BrightPath Learning (Fictional)",
+    "industry": "Education",
+    "stage": "Technical Validation",
+    "business_problem": "The institution needs a secure analytics platform to unify student engagement data and improve reporting.",
+    "aws_solution": "Amazon Redshift, AWS Glue, Amazon QuickSight",
+    "estimated_monthly_aws_spend": 2400,
+    "target_close_date": "2027-03-15",
+    "next_action": "Validate data sources and security requirements",
+    "owner": "Cloud Solutions Lead"
+  },
+  {
+    "opportunity_id": "PP-1003",
+    "customer_name": "Cedar Health Network (Fictional)",
+    "industry": "Healthcare",
+    "stage": "Prospect",
+    "business_problem": "Initial discussion indicates a need to modernize workloads and improve operational visibility.",
+    "aws_solution": "",
+    "estimated_monthly_aws_spend": 0,
+    "target_close_date": "",
+    "next_action": "",
+    "owner": "Alliance Manager"
+  },
+  {
+    "opportunity_id": "PP-1004",
+    "customer_name": "Aster Retail Group (Fictional)",
+    "industry": "Retail",
+    "stage": "Business Validation",
+    "business_problem": "The customer is evaluating a scalable commerce data platform to improve forecasting and customer insights.",
+    "aws_solution": "Amazon S3, AWS Glue, Amazon SageMaker",
+    "estimated_monthly_aws_spend": 3200,
+    "target_close_date": "2027-01-31",
+    "next_action": "Confirm business validation criteria with customer sponsor",
+    "owner": "Partner Sales Lead"
+  }
+]
